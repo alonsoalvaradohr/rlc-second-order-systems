@@ -3,9 +3,7 @@
 # RLC Second-Order Systems
 ### Arquitectura dual serie/paralelo y dinámica de segundo orden
 
-[![LaTeX](https://img.shields.io/badge/LaTeX-TikZ-479A5F?style=for-the-badge&logo=latex)](figures/tikz/master_rlc_second_order.tex)
-[![Dossier](https://img.shields.io/badge/Dossier-21_paginas-005596?style=for-the-badge)](main.pdf)
-[![Estado](https://img.shields.io/badge/Estado-Dossier_publicado-64748B?style=for-the-badge)](PLAN.md)
+![LaTeX: TikZ; Dossier: 21 páginas; Estado: Publicado](docs/visual/project-badges.svg)
 
 [Atlas de ingeniería](https://github.com/alonsoalvaradohr/engineering-visual-atlas) · [Objetivo](GOAL.md) · [Plan](PLAN.md) · [Dossier completo](main.pdf)
 
